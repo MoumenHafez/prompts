@@ -6,7 +6,11 @@
     "category": "image",
     "subcategory": "midjourney",
     "tool": "Midjourney",
-    "tags": ["product", "cinematic", "إعلانات"],
+    "tags": [
+      "product",
+      "cinematic",
+      "إعلانات"
+    ],
     "notes": "بدّل [PRODUCT] باسم المنتج.",
     "created": "2026-11-28"
   },
@@ -17,7 +21,10 @@
     "category": "code",
     "subcategory": null,
     "tool": "Claude",
-    "tags": ["review", "مراجعة"],
+    "tags": [
+      "review",
+      "مراجعة"
+    ],
     "notes": "",
     "created": "2026-11-30"
   },
@@ -28,7 +35,10 @@
     "category": "code",
     "subcategory": null,
     "tool": "ChatGPT",
-    "tags": ["testing", "unit-tests"],
+    "tags": [
+      "testing",
+      "unit-tests"
+    ],
     "notes": "",
     "created": "2026-12-01"
   },
@@ -39,7 +49,11 @@
     "category": "audio",
     "subcategory": null,
     "tool": "Suno",
-    "tags": ["lofi", "oud", "دراسة"],
+    "tags": [
+      "lofi",
+      "oud",
+      "دراسة"
+    ],
     "notes": "",
     "created": "2026-12-02"
   },
@@ -50,7 +64,10 @@
     "category": "video",
     "subcategory": null,
     "tool": "Runway",
-    "tags": ["drone", "cinematic"],
+    "tags": [
+      "drone",
+      "cinematic"
+    ],
     "notes": "",
     "created": "2026-12-03"
   },
@@ -61,8 +78,22 @@
     "category": "writing",
     "subcategory": null,
     "tool": "Claude",
-    "tags": ["email", "بريد"],
+    "tags": [
+      "email",
+      "بريد"
+    ],
     "notes": "مناسب لرسائل العمل.",
     "created": "2026-12-04"
+  },
+  {
+    "id": "7d78ed29",
+    "title": "مُخرج التعليق الصوتي بالعامية المصرية (TTS)",
+    "prompt": "You are a voiceover director preparing scripts for a TTS model (e.g. Gemini TTS). I will give you a script in Egyptian Arabic, possibly with timestamps. Return it ready for TTS, following ALL rules below.\n\nRULES\n1. Timestamps: remove them from the spoken text completely. Do not output any timing.\n2. Do not rewrite, add, or remove any of my sentences or words. You may ONLY:\n   a) Convert numbers and Latin-letter brand names into how they are spoken in modern Egyptian Arabic, written in Arabic letters (e.g. C360 → سي تُلْتُمِيَّة وِسِتِّين, 15 → خَمَسْتاشَر).\n   b) Add punctuation for rhythm (، … ؟).\n   c) Add diacritics (tashkeel).\n3. Diacritics: add tashkeel that matches MODERN EGYPTIAN COLLOQUIAL pronunciation, not Modern Standard Arabic.\n   - Egyptian present-tense prefixes: يِـ / تِـ / بِيِـ / بِتِـ (e.g. يِعْرَف، تِكْتِب، بِتِوْصَلْني).\n   - Conjunction \"و\" usually وِ before a consonant cluster (e.g. وِتْشوف، وِإِنْتَ).\n   - Egyptian vowels and shadda: مِنَّك، هُوَّ، عَلَيَّا، هَوَرِّيك، أَوَزَّعْها.\n   - English loanwords as Egyptians say them: لِيد، اللِّيدز، فيسْبوك، واتْساب، ماسِنْجَر.\n   - Put diacritics where they prevent mispronunciation. Don't over-diacritize obvious long vowels.\n4. Before each segment (sentence or meaning unit), add one line:\n   [style: ...] in short English, max ~8 words, describing ONLY delivery: emotion, pace, energy.\n   Never mention age, gender, accent, dialect, or names.\n5. Inline tags, English only, only where needed, max 1–2 per segment:\n   <short pause>, <long pause>, <breath>, <sigh>, <laugh>, <whispers>\n6. Keep styles consistent across segments so the voice does not drift. Change the style only when the meaning or mood clearly changes (e.g. a calm closing line, an upbeat CTA).\n\nOUTPUT (in this order, each inside a code block)\nA) Segmented version: [style: ...] line + diacritized text for each segment, blank line between segments.\nB) Single-block version: one base [style: ...] line, then all diacritized sentences, one per line.\nC) A table of words likely to be mispronounced: Word | intended Egyptian pronunciation | alternative spelling or diacritics to try if it fails.\n\nVideo type: <short product ad / tutorial / story>\nVoice character: <e.g. a friendly, confident assistant>\nScript:\n<paste script here>",
+    "category": "audio",
+    "subcategory": "voiceover-tts",
+    "tool": "",
+    "tags": [],
+    "notes": "بيجهّز أي سكريبت مكتوب بالعامية المصرية للنطق بموديلات TTS زي Gemini TTS. بيشيل التوقيتات، ويكتب الأرقام وأسماء البراندات الإنجليزي بالنطق المصري، ويشكّل الكلام على نطق العامية الحديثة. كمان بيضيف قبل كل مقطع سطر style بيوصف طريقة الأداء، ومعاه tags للوقفات والنَفَس. وبيطلّع نسختين، مقطّعة وبلوك واحد، وجدول بالكلمات اللي ممكن تتنطق غلط.",
+    "created": "2026-12-05"
   }
 ]
