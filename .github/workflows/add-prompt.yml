@@ -1,0 +1,48 @@
+name: Add prompt from issue
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  add:
+    # صاحب المستودع فقط
+    if: >-
+      github.event.issue.state == 'open' &&
+      startsWith(github.event.issue.title, '[prompt]') &&
+      github.event.issue.user.login == github.repository_owner &&
+      github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Add, validate and push
+        env:
+          # عبر متغير بيئة وليس داخل الأمر، لمنع حقن الأوامر
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          TZ: Africa/Cairo
+        run: |
+          fail() {
+            gh issue comment "$ISSUE" -R "$REPO" --body "❌ لم تتم الإضافة: $1"
+            exit 1
+          }
+          out=$(python3 scripts/add_from_issue.py) || fail "$out"
+          python3 scripts/validate.py || fail "فشل التحقق من البيانات، راجع سجل Actions."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Add prompt $out (issue #$ISSUE)"
+          git push origin HEAD:main || fail "تعذّر الرفع على main (راجع إعدادات حماية الفرع، أو عدّل الـ Issue لإعادة المحاولة)."
+          # الرفع بـ GITHUB_TOKEN لا يشغّل workflow آخر تلقائياً، فنشغّل النشر يدوياً
+          gh workflow run pages.yml -R "$REPO" --ref main || fail "تمت الإضافة (id: $out) لكن تعذّر تشغيل النشر. شغّله من تبويب Actions."
+          gh issue close "$ISSUE" -R "$REPO" --comment "✅ تمت الإضافة (id: $out). الموقع يتحدث خلال دقائق."

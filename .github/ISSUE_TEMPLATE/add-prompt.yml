@@ -1,0 +1,47 @@
+name: إضافة برومبت
+description: لصاحب المكتبة فقط. الاقتراحات من غيره تتم بـ Pull Request.
+title: "[prompt] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: العنوان
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: التصنيف
+      options: [image, audio, video, code, writing, other]
+    validations:
+      required: true
+  - type: input
+    id: new_category
+    attributes:
+      label: تصنيف جديد
+      description: اختياري. لو كتبته يُستخدم بدل التصنيف المختار.
+  - type: input
+    id: sub
+    attributes:
+      label: التصنيف الفرعي
+      description: اختياري. اسم أو id، ولو غير موجود يُنشأ.
+  - type: input
+    id: tool
+    attributes:
+      label: الأداة
+  - type: input
+    id: tags
+    attributes:
+      label: الوسوم
+      description: مفصولة بفاصلة
+  - type: input
+    id: notes
+    attributes:
+      label: ملاحظات
+  # لازم يبقى آخر حقل: كل ما بعد عنوانه يُعتبر نص البرومبت
+  - type: textarea
+    id: prompt
+    attributes:
+      label: نص البرومبت
+    validations:
+      required: true

@@ -60,6 +60,15 @@ python scripts/add_prompt.py --category image --sub midjourney \
 
 يعمل الوضع غير التفاعلي عند توفر التصنيف والعنوان ومصدر النص. التصنيفات الجديدة تُنشأ من الوضع التفاعلي.
 
+## الإضافة من GitHub (بدون جهاز)
+1. افتح **Issues → New issue → إضافة برومبت**.
+2. املأ النموذج واضغط **Create**.
+3. يضيف الـ workflow البرومبت، ثم يغلق الـ Issue وينشر الموقع. لو فشل يكتب السبب في تعليق، وتعديل الـ Issue يعيد المحاولة.
+
+يعمل لصاحب المستودع فقط. الـ Issues في المستودع العام ظاهرة للجميع.
+
+**المتطلبات:** مصدر Pages هو **GitHub Actions**، و`main` لا يشترط Pull Request ولا status checks، لأن هذا يمنع الـ workflow من الرفع. أبقِ منع force push والحذف.
+
 ## التعديل والحذف
 عدّل `data/prompts.json` مباشرة، ثم `make validate`، ثم commit و push.
 
@@ -74,6 +83,8 @@ python scripts/add_prompt.py --category image --sub midjourney \
 4. الرابط: `https://USERNAME.github.io/prompts/`
 
 ## حماية فرع main
+> لو تستخدم الإضافة من GitHub فلا تفعّل شرطَي Pull Request و status checks (البند 4).
+
 الغرباء لا يستطيعون الكتابة في مستودعك أصلاً؛ طريقهم الوحيد Fork ثم Pull Request. الحماية تضيف ضمانات ضد الأخطاء وضد أي متعاون تضيفه لاحقاً.
 
 1. عدّل `.github/CODEOWNERS` وضع اسم حسابك.
