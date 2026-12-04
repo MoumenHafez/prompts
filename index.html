@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">
+  <meta name="color-scheme" content="light dark">
+  <title>prompts | مكتبة البرومبتات</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="wrap header">
+    <div>
+      <h1 data-i18n="heading"></h1>
+      <p class="muted" data-i18n="subtitle"></p>
+    </div>
+    <button type="button" id="lang" class="btn"></button>
+  </header>
+
+  <main class="wrap">
+    <input type="search" id="search" class="control search" autocomplete="off">
+
+    <div id="categories" class="chips" role="group"></div>
+    <div id="subcategories" class="chips sub" role="group" hidden></div>
+
+    <div class="toolbar">
+      <select id="tool" class="control"></select>
+      <select id="sort" class="control"></select>
+      <button type="button" id="reset" class="btn" data-i18n="reset"></button>
+      <span id="count" class="muted" aria-live="polite"></span>
+    </div>
+
+    <div id="status" class="empty" hidden></div>
+    <div id="list" class="grid"></div>
+  </main>
+
+  <noscript><p class="empty">هذا الموقع يحتاج JavaScript.</p></noscript>
+  <script src="assets/app.js"></script>
+</body>
+</html>

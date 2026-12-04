@@ -1,0 +1,68 @@
+[
+  {
+    "id": "a1f3c9d2",
+    "title": "صورة منتج سينمائية",
+    "prompt": "Cinematic product photo of [PRODUCT] on a wet black stone, soft rim light, shallow depth of field, volumetric haze, 85mm lens, ultra detailed --ar 4:5 --style raw",
+    "category": "image",
+    "subcategory": "midjourney",
+    "tool": "Midjourney",
+    "tags": ["product", "cinematic", "إعلانات"],
+    "notes": "بدّل [PRODUCT] باسم المنتج.",
+    "created": "2026-11-28"
+  },
+  {
+    "id": "b72e04aa",
+    "title": "مراجعة كود احترافية",
+    "prompt": "أنت مراجع كود خبير. راجع الكود التالي وركّز على:\n1. الأخطاء المنطقية والحالات الحدّية\n2. الثغرات الأمنية\n3. الأداء\n4. سهولة القراءة\n\nلكل ملاحظة: اذكر السطر، وسبب المشكلة، والإصلاح المقترح. رتّب الملاحظات حسب الخطورة.\n\nالكود:\n[CODE]",
+    "category": "code",
+    "subcategory": null,
+    "tool": "Claude",
+    "tags": ["review", "مراجعة"],
+    "notes": "",
+    "created": "2026-11-30"
+  },
+  {
+    "id": "c5d81f6b",
+    "title": "Unit test generator",
+    "prompt": "Write unit tests for the function below using [FRAMEWORK].\nCover the happy path, edge cases, and invalid input.\nName each test after the behaviour it checks. Do not change the function.\n\n[FUNCTION]",
+    "category": "code",
+    "subcategory": null,
+    "tool": "ChatGPT",
+    "tags": ["testing", "unit-tests"],
+    "notes": "",
+    "created": "2026-12-01"
+  },
+  {
+    "id": "d90b3e17",
+    "title": "موسيقى خلفية هادئة للدراسة",
+    "prompt": "Lo-fi instrumental, 70 BPM, warm Rhodes chords, soft vinyl crackle, mellow oud melody, no vocals, seamless loop",
+    "category": "audio",
+    "subcategory": null,
+    "tool": "Suno",
+    "tags": ["lofi", "oud", "دراسة"],
+    "notes": "",
+    "created": "2026-12-02"
+  },
+  {
+    "id": "e4a6c852",
+    "title": "لقطة درون لمدينة وقت الغروب",
+    "prompt": "Slow aerial drone shot flying over an old Mediterranean city at golden hour, long shadows, birds crossing the frame, gentle forward motion, photorealistic, 8 seconds",
+    "category": "video",
+    "subcategory": null,
+    "tool": "Runway",
+    "tags": ["drone", "cinematic"],
+    "notes": "",
+    "created": "2026-12-03"
+  },
+  {
+    "id": "f13d7a90",
+    "title": "تحسين رسالة بريد إلكتروني",
+    "prompt": "أعد صياغة الرسالة التالية بالعربية الفصحى بأسلوب مهني ومختصر، مع الحفاظ على المعنى. اقترح أيضاً عنواناً مناسباً للرسالة.\n\n[الرسالة]",
+    "category": "writing",
+    "subcategory": null,
+    "tool": "Claude",
+    "tags": ["email", "بريد"],
+    "notes": "مناسب لرسائل العمل.",
+    "created": "2026-12-04"
+  }
+]

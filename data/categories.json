@@ -1,0 +1,15 @@
+[
+  {
+    "id": "image",
+    "name": "توليد الصور",
+    "name_en": "Image",
+    "subcategories": [
+      { "id": "midjourney", "name": "Midjourney" }
+    ]
+  },
+  { "id": "audio", "name": "الصوت", "name_en": "Audio", "subcategories": [] },
+  { "id": "video", "name": "الفيديو", "name_en": "Video", "subcategories": [] },
+  { "id": "code", "name": "الكود", "name_en": "Code", "subcategories": [] },
+  { "id": "writing", "name": "الكتابة", "name_en": "Writing", "subcategories": [] },
+  { "id": "other", "name": "أخرى", "name_en": "Other", "subcategories": [] }
+]
