@@ -25,7 +25,12 @@
     "id": "video",
     "name": "الفيديو",
     "name_en": "Video",
-    "subcategories": []
+    "subcategories": [
+      {
+        "id": "mwshn-jrafyk",
+        "name": "موشن جرافيك"
+      }
+    ]
   },
   {
     "id": "code",
